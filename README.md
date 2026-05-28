@@ -78,3 +78,15 @@ All historical figures come exclusively from the **KHC 10-K FY2025** (fiscal yea
 - **Source:** [KHC SEC Filings](https://ir.kraftheinzcompany.com/financials/sec-filings)
 
 > **Note on FY2023A:** Certain balance sheet line items (PP&E, non-current assets and liabilities) were not available in the FY2025 10-K for FY2023A. These cells are marked with `--` in the model.
+
+## Screenshots
+
+### Assumptions
+![Assumptions](01_Assumptions.png)
+
+### Income Statement (Projected)
+![Income Statement](08_IS_Income_Statement.png)
+
+### QA Dashboard
+![QA Checks](11_Checks_QA_Dashboard.png)
+
