@@ -1,5 +1,5 @@
 # KHC Financial Model
-### The Kraft Heinz Company (NASDAQ: KHC) | Technical Assessment — NoNighter LLC
+### The Kraft Heinz Company (NASDAQ: KHC)
 
 **Analyst:** Julian Safadi | **Date:** May 2026 | **Historical source:** 10-K FY2025 (SEC Filing)
 
